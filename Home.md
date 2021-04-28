@@ -8,7 +8,14 @@ All the content for this site is in the [content](https://github.com/montymxb/ch
 
 These files are written markdown, so you can make changes to them by editing the page on github, or you can clone it locally to work on it there.
 
-If you need to add an image you can write the following: `{{< center-img src="../img/IMG_HERE.png" width="600" >}}`. All you need is to make sure the name of the image matches what exists in the assets (see the section below on how to add images to the assets). You can leave the width alone, unless you want to make the image slightly larger or smaller.
+If you need to add an image you can use the familiar way of doing it in markdown as follows:
+```markdown
+![A Sentence to Describe My Image](../img/IMG_HERE.png)
+```
+
+If you want something a bit more custom, you can write the following: `{{< center-img src="../img/IMG_HERE.png" width="600" >}}`. 
+
+For either of these, all you need is to make sure the name of the image matches what exists in the assets (see the section below on how to add images to the assets). You can leave the width alone, unless you want to make the image slightly larger or smaller.
 
 ## How to add assets (images/pdfs/etc.)
 
