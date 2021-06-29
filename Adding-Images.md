@@ -1,1 +1,3 @@
-WIP
+## How to add assets (images/pdfs/etc.)
+
+All assets are added to the [static](https://github.com/montymxb/childsplay/tree/main/static) folder. In here you can find a separate folder for adding images. If you would like to link a pdf, you can add it underneath static by itself. Anything you put in static will be accessible under the url `research.engr.oregonstate.edu/childsplay/...`. For an image, this would be something like `research.engr.oregonstate.edu/childsplay/img/bogl.jpg`. Using the example of how to add an image above, you can usually write `../img/ABC.jpg` to reference an image that you've added here.
