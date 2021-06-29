@@ -1,4 +1,4 @@
-This quick start guide is intended to get you quickly editing and updating the pages on the Childsplay site.
+This quick start guide is intended to get you quickly editing and updating the pages on the Childsplay site. You can also watch the [quick start video](https://media.oregonstate.edu/media/t/1_t7zp27z8).
 
 ### Overview
 
