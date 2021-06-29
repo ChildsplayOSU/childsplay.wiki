@@ -4,7 +4,7 @@ This wiki will help you get started working with the [Childsplay website](https:
 
 You can use the pages of this wiki to familiarize yourself with working on various aspects of the childsplay website.
 
-- [Quick Start](../Quick-Start)
+- [Quick Start](Quick-Start)
 - [Adding Pages](../Adding-Pages)
 - [Adding Images](../Adding-Images)
 - [Adding Custom Elements](../Adding-Custom-Elements)
